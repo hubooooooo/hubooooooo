@@ -66,6 +66,12 @@
     <td colspan="4"><b>📢 分享与内容</b></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/hubooooooo/agent-eval-course"><b>agent-eval-course</b></a></td>
+    <td>Agent 评测课：写给 AI 产品经理的 Agent 评测入门，讲清是什么、为什么重要、怎么做；<a href="https://www.douyin.com/video/7711626260706757888">抖音课程视频</a> + HTML 课件 + 美团《Agent 评测白皮书》01/02 原文 PDF</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/agent-eval-course?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/agent-eval-course?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/hubooooooo/FDE-Shanghai-2026-Share"><b>FDE-Shanghai-2026-Share</b></a></td>
     <td>2026 上海分享会《FDE：明年中国公司只招 AI 人才了》配套资料包：逐字稿 + 七步案例文档（脱敏版）</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/FDE-Shanghai-2026-Share?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
