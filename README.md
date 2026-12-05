@@ -78,6 +78,12 @@
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/agent-eval-course?style=flat-square&label=%E2%98%85" alt="stars"></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/hubooooooo/ai-pet-template"><b>ai-pet-template</b></a></td>
+    <td>做一只你自己的 AI 宠物：零基础教学模板，不用会编程，跟着 AI 编程工具一步步做出住在手机里的宠物：能聊天、被摸有反应、会饿会困要照顾、能听你说话、用摄像头认出你在笑在挥手，最后发个链接给朋友打开；内含通用的 AI 编程流程（skills）和教师讲义</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/ai-pet-template?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/ai-pet-template?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/hubooooooo/FDE-Shanghai-2026-Share"><b>FDE-Shanghai-2026-Share</b></a></td>
     <td>2026 上海分享会《FDE：明年中国公司只招 AI 人才了》配套资料包：逐字稿 + 七步案例文档（脱敏版）</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/FDE-Shanghai-2026-Share?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
