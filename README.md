@@ -42,6 +42,12 @@
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/Personal-Agent?style=flat-square&label=%E2%98%85" alt="stars"></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/hubooooooo/recall"><b>recall</b> 🆕</a></td>
+    <td>Recall 个人第二大脑（基于 Personal-Agent 底座）：抖音、B 站、X、YouTube、小宇宙的收藏自动入库，本机转写 + 中文摘要，自动找出新旧收藏的印证 / 冲突 / 更新，生成知识地图、主题页和时间脉络；问答只依据你的收藏、每句标出处，可跳到视频对应秒数；采集器只读，跑在自己的 Mac 上</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/recall?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/recall?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/hubooooooo/shortfilm-agent"><b>shortfilm-agent</b></a></td>
     <td>AIGC 内容生产 Agent 教学底座：场景包驱动的多阶段图像 / 视频生成流程（短片、电商广告、漫剧、旅游宣传、商品海报）</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/shortfilm-agent?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
