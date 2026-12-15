@@ -99,8 +99,11 @@
     <td colspan="4"><b>✍️ 博客</b></td>
   </tr>
   <tr>
-    <td><a href="https://hubooooooo.github.io/ai-pm-articles/"><b>AI 产品经理手记</b></a></td>
-    <td><a href="https://hubooooooo.github.io/ai-pm-articles/2026/11/07/user-effort-over-agent-count.html">用户到底省了多少事？——从「折叠子 Agent」谈 AI 办公产品的价值</a></td>
+    <td><a href="https://github.com/hubooooooo/ai-pm-articles"><b>AI 产品经理手记</b></a></td>
+    <td>
+      <a href="https://github.com/hubooooooo/ai-pm-articles/blob/main/2026-12-15-langchain-2027-agent-report/langchain-2027-agent-report-part-1.md">LangChain 2027 Agent 研究报告解读（上篇）</a> · <a href="https://github.com/hubooooooo/ai-pm-articles/blob/main/2026-12-15-langchain-2027-agent-report/langchain-2027-agent-report-part-2.md">下篇</a><br>
+      <a href="https://github.com/hubooooooo/ai-pm-articles/blob/main/2026-11-07-user-effort-over-agent-count/user-effort-over-agent-count.md">用户到底省了多少事？——从「折叠子 Agent」谈 AI 办公产品的价值</a>
+    </td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/ai-pm-articles?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/ai-pm-articles?style=flat-square&label=%E2%98%85" alt="stars"></td>
   </tr>
