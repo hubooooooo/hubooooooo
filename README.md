@@ -42,7 +42,7 @@
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/Personal-Agent?style=flat-square&label=%E2%98%85" alt="stars"></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/hubooooooo/recall"><b>recall</b> 🆕</a></td>
+    <td><a href="https://github.com/hubooooooo/recall"><b>recall</b></a></td>
     <td>Recall 个人第二大脑（基于 Personal-Agent 底座）：抖音、B 站、X、YouTube、小宇宙的收藏自动入库，本机转写 + 中文摘要，自动找出新旧收藏的印证 / 冲突 / 更新，生成知识地图、主题页和时间脉络；问答只依据你的收藏、每句标出处，可跳到视频对应秒数；采集器只读，跑在自己的 Mac 上</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/recall?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/recall?style=flat-square&label=%E2%98%85" alt="stars"></td>
@@ -73,6 +73,27 @@
     <td>做一只你自己的 AI 宠物：零基础教学模板，不用会编程，跟着 AI 编程工具一步步做出住在手机里的宠物：能聊天、被摸有反应、会饿会困要照顾、能听你说话、用摄像头认出你在笑在挥手，最后发个链接给朋友打开；内含通用的 AI 编程流程（skills）和教师讲义</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/ai-pet-template?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
     <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/ai-pet-template?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
+    <td colspan="4"><b>📚 手册与资料库</b></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hubooooooo/ai-native-agent-stack"><b>ai-native-agent-stack</b> 🆕</a></td>
+    <td>AI-Native Agent 全栈开源项目选型手册：把一个完整的 Agent 拆成九层做选型对照，配 Specimen 前端复用库（302 个开源项目的截图、组件源码、Design Tokens 和一键复刻 Prompt）</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/ai-native-agent-stack?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/ai-native-agent-stack?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hubooooooo/apple-silicon-llm-sft-guide"><b>apple-silicon-llm-sft-guide</b> 🆕</a></td>
+    <td>Apple Silicon Mac 本地大模型部署与 SFT 微调落地手册：硬件矩阵、模型选型、LM Studio / MLX 推理和 mlx-lm QLoRA 微调全流程；<a href="https://hubooooooo.github.io/apple-silicon-llm-sft-guide/">在线阅读</a></td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/apple-silicon-llm-sft-guide?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/apple-silicon-llm-sft-guide?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/hubooooooo/founderpark-interviews"><b>founderpark-interviews</b> 🆕</a></td>
+    <td>Founder Park 人物采访存档：2022–2026 年的 463 篇访谈对话，一篇一个 Markdown 文件，带总目录索引和按主题选读</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/founderpark-interviews?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/founderpark-interviews?style=flat-square&label=%E2%98%85" alt="stars"></td>
   </tr>
   <tr>
     <td colspan="4"><b>📢 分享与内容</b></td>
