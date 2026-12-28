@@ -99,6 +99,12 @@
     <td colspan="4"><b>📢 分享与内容</b></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/hubooooooo/how-to-talk-to-ai"><b>how-to-talk-to-ai</b> 🆕</a></td>
+    <td>如何和 AI 进行有效对话：40 分钟零基础实操课，12 条大白话法则 + 实战拆解，把「许愿式提问」变成「协作式对话」；<a href="https://www.douyin.com/video/7723292094235692339">抖音课程视频</a> + 23 页交互 HTML 课件 + 完整讲义 + 可复制提示词卡</td>
+    <td><img src="https://img.shields.io/github/last-commit/hubooooooo/how-to-talk-to-ai?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
+    <td align="center"><img src="https://img.shields.io/github/stars/hubooooooo/how-to-talk-to-ai?style=flat-square&label=%E2%98%85" alt="stars"></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/hubooooooo/agent-eval-course"><b>agent-eval-course</b></a></td>
     <td>Agent 评测课：写给 AI 产品经理的 Agent 评测入门，讲清是什么、为什么重要、怎么做；<a href="https://www.douyin.com/video/7711626260706757888">抖音课程视频</a> + HTML 课件 + 美团《Agent 评测白皮书》01/02 原文 PDF</td>
     <td><img src="https://img.shields.io/github/last-commit/hubooooooo/agent-eval-course?style=flat-square&label=%E6%9B%B4%E6%96%B0" alt="last-commit"></td>
